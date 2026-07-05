@@ -1,0 +1,12 @@
+[project]
+name = "local-ollama-agent"
+version = "0.1.0"
+description = "Fully local ADK agent running on Ollama — no cloud account or API key required"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "google-adk>=1.15.0,<2.0.0",
+    "litellm>=1.70.0",
+]
+
+[tool.uv]
+package = false
